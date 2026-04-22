@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="1D55C09358AFEA49E5D388EFB268B75D1C7AD99538C394A97AFB160E03D366A53917FBCEEC44996E0A844E93CE403882A5A9213D42B4718A9F95E07C1AEF1306" Timestamp="1DCB581E94CAC02" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="8.1.0.50414" FeatureSetName="Commandes LabVIEW" Name="http://www.ni.com/Controls.LabVIEW.Design" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.1.0.50414" FeatureSetName="LabVIEW Virtual Instrument" Name="http://www.ni.com/LabVIEW.VI" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.1.0.50414" FeatureSetName="Composantes de langage communes" Name="http://www.ni.com/MocCommon" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.1.0.50414" FeatureSetName="Éditeur" Name="http://www.ni.com/PanelCommon" OldestCompatibleVersion="6.1.0.0" Version="6.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.1.0.50414" FeatureSetName="Éditeur" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="8.1.0.50414" Name="LabVIEW NXG" Version="5.0.0" />
+	</SourceModelFeatureSet>
+	<VirtualInstrument CustomTitle="Fonction" Id="1" xmlns="http://www.ni.com/LabVIEW.VI">
+		<Icon Id="2" ListViewIconCrop="0 0 40 40" xmlns="http://www.ni.com/PlatformFramework">
+			<IconPanel Height="[float]40" Id="3" Left="[float]0" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Resize" Top="[float]0" Width="[float]40">
+				<IconTemplate ClipMargin="[SMThickness]3,3,3,3" Height="[float]40" Id="4" Left="[float]0" TemplateName="[string]Gray" Top="[float]0" Width="[float]40">
+					<Rectangle Fill="[SMSolidColorBrush]#ff727272" Id="5" IsHitTestVisible="[bool]False" Left="[float]0" MinHeight="[float]1" MinWidth="[float]1" RadiusX="[float]4" RadiusY="[float]4" Top="[float]0" />
+					<Rectangle Fill="[SMSolidColorBrush]#ffe5e5e5" Id="6" IsHitTestVisible="[bool]False" Left="[float]0" Margin="[SMThickness]1,1,1,1" MinHeight="[float]1" MinWidth="[float]1" RadiusX="[float]2.5" RadiusY="[float]2.5" Stroke="[SMSolidColorBrush]#fff2f2f2" Top="[float]0" />
+					<FileNameText Attached="[bool]True" Id="7" Left="[float]6" Margin="[SMThickness]2,2,2,2" SizeMode="[TextModelSizeMode]AutoFont" Text="[string]Function" TextAlignment="[TextAlignment]Center" TextWrapping="[TextWrapping]Wrap" Top="[float]0" VerticalScrollBarVisibility="[ScrollBarVisibility]Hidden">
+						<FontSetting FontFamily="Segoe UI" FontSize="6.75" Id="120e28a3d406477ca20be9173de7c5b7" />
+					</FileNameText>
+				</IconTemplate>
+			</IconPanel>
+		</Icon>
+		<ConnectorPane Height="40" Id="9" ListViewHeight="40" ListViewWidth="150" Width="40" xmlns="http://www.ni.com/PlatformFramework">
+			<ConnectorPaneTerminal />
+			<ConnectorPaneTerminal Hotspot="0 15" />
+			<ConnectorPaneTerminal Hotspot="0 25" />
+			<ConnectorPaneTerminal Hotspot="0 35" />
+			<ConnectorPaneTerminal Hotspot="15 0" />
+			<ConnectorPaneTerminal Hotspot="25 0" />
+			<ConnectorPaneTerminal Hotspot="40 5" />
+			<ConnectorPaneTerminal Hotspot="40 15" />
+			<ConnectorPaneTerminal Hotspot="40 25" />
+			<ConnectorPaneTerminal Hotspot="40 35" />
+			<ConnectorPaneTerminal Hotspot="15 40" />
+			<ConnectorPaneTerminal Hotspot="25 40" />
+		</ConnectorPane>
+		<DiagramUnplacedItems Id="10" xmlns="http://www.ni.com/MocCommon" />
+		<FrontPanelUnplacedItems Id="11" Left="[float]0" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Fixed" Top="[float]0">
+			<NumericText BaseName="[string]Numérique" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="eaaf6cf7b5db41f7a0ae3965ec345c90" Interval="[int]1" IsReadOnly="[bool]True" Label="[UIModel]7162c36dbd564d5799e62d14b49e3edc" Left="[float]164" Maximum="[int]2147483647" Minimum="[int]-2147483648" TabIndex="[int]0" Top="[float]132" Value="{DataItemBinding Id=75eb5bb091cc4b8c8f892df2c423da17}" ValueFormatter="[string]LV:0" ValueType="[Type]Int32" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="7162c36dbd564d5799e62d14b49e3edc" LabelOwner="[UIModel]eaaf6cf7b5db41f7a0ae3965ec345c90" Left="[float]164" Text="[string]for local" Top="[float]112" Width="[float]41" xmlns="http://www.ni.com/PanelCommon" />
+		</FrontPanelUnplacedItems>
+		<BlockDiagram Id="12">
+			<FlatSequence Bounds="-785 -430 1020 490" Id="b195c8e199754e5688370a8d41e8272a">
+				<FlatSequence.Frame Bounds="5 10 115 470" Id="37ea1713ad97436db5fe88c552285cc0">
+					<TickCount Bounds="20 280 40 40" Id="19fd08774f0042ef8b91218cd4724c11" Label="f405fd1a9d10413c83bf074afc46470b" />
+					<NodeLabel AttachedTo="19fd08774f0042ef8b91218cd4724c11" Bounds="20 263 182 14" Id="f405fd1a9d10413c83bf074afc46470b" IsReadOnly="True" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+						<p.Text>Compte du timer (millisecondes)</p.Text>
+					</NodeLabel>
+					<Wire Id="dffec9841e1a4fde9d6edb62c6ab4215" Joints="N(19fd08774f0042ef8b91218cd4724c11:timer value)|(60,300) h(10) v(90) N(3cc7cf90bd044ae7a776b18e67867dd6:37ea1713ad97436db5fe88c552285cc0)|(111,390)" xmlns="http://www.ni.com/PlatformFramework" />
+				</FlatSequence.Frame>
+				<FlatSequence.Frame Bounds="125 10 676 470" Id="12a9c4ea0f7243d18badd33f3769c660">
+					<Wire Id="fab5172cf48466c95975a8b39c79185" Joints="N(3cc7cf90bd044ae7a776b18e67867dd6:12a9c4ea0f7243d18badd33f3769c660)|(4,390) N(9496da6c5c8c446293279dfc1defbc1b:12a9c4ea0f7243d18badd33f3769c660)|(672,390)" xmlns="http://www.ni.com/PlatformFramework" />
+					<Literal Bounds="51 210 40 16" DataType="Int32" Id="c5cfc41c37a7436492c91e439ed19d7d" xmlns="http://www.ni.com/MocCommon">
+						<p.Data>0</p.Data>
+						<NumericBehavior Interpretation="Exact" ValueFormatter="LV:0" />
+					</Literal>
+					<Wire Id="49fb357934df4cfa9212fd45dc2f5097" Joints="N(c5cfc41c37a7436492c91e439ed19d7d:Out)|(91,215) N(ef6ddbc21f734b47b7d5b94771b77d1d:8d99f2fe9ff04835ba749738d533cee7)|(116,215)" xmlns="http://www.ni.com/PlatformFramework" />
+					<DataAccessor Bounds="61 75 40 15" DataItem="b829c771cdbf4c0cbc8464a06dd374c6" Id="9b5ceda7470147c1a51d09695025e6b0" Label="97eba53068174d68958ce6bc2f0aa348" xmlns="http://www.ni.com/MocCommon">
+						<Terminal DataType="Int32" Direction="Output" Hotspot="40 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+					</DataAccessor>
+					<NodeLabel AttachedTo="9b5ceda7470147c1a51d09695025e6b0" Bounds="3 75 53 14" Id="97eba53068174d68958ce6bc2f0aa348" xmlns="http://www.ni.com/PlatformFramework">
+						<p.Text>#of loops</p.Text>
+					</NodeLabel>
+					<Wire Id="e21bac553cdf40c4907b158ac7757cfb" Joints="N(9b5ceda7470147c1a51d09695025e6b0:Value)|(101,80) N(2920c9ea3fa6488ca126c019fe9c5ae9:8d99f2fe9ff04835ba749738d533cee7)|(116,80)" xmlns="http://www.ni.com/PlatformFramework" />
+					<DataAccessor Bounds="55 145 40 15" DataItem="386bff9713cf4e62a1bd5d36a54c62de" Id="970d08c349c9467ea10aaeceffdef8ce" Label="8b4ab06ac2f0480a81e0289cd1af7592" xmlns="http://www.ni.com/MocCommon">
+						<Terminal DataType="@3820a4e32d034456aea9b278cff18d9a" Direction="Output" Hotspot="40 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+					</DataAccessor>
+					<NodeLabel AttachedTo="970d08c349c9467ea10aaeceffdef8ce" Bounds="7 145 43 14" Id="8b4ab06ac2f0480a81e0289cd1af7592" xmlns="http://www.ni.com/PlatformFramework">
+						<p.Text>method</p.Text>
+					</NodeLabel>
+					<CaseStructure Bounds="120 35 490 350" DataType="@3820a4e32d034456aea9b278cff18d9a" Default="8b02ae553ecc408b920623479d7013e4" Id="8d99f2fe9ff04835ba749738d533cee7" Selected="8b02ae553ecc408b920623479d7013e4" UserSelectorBounds="126.4 0 236.8 16.8">
+						<CaseStructure.Case Bounds="5 5 480 340" Id="d230be0683f1440fb1d335df819482ff" Pattern="&quot;for loop with locals&quot;">
+							<ForLoop Bounds="103 33 376 286" DiagramId="8f257414f3e64ec2a15d1378db9c9c0c" Id="e6e59ba85bc64272b31633ab74ba5aae">
+								<LoopIteration Bounds="5 255 15 15" Id="eb1bb49de4954e7487ab4de81fd477ad" />
+								<DataAccessor Bounds="235 130 40 15" DataItem="75eb5bb091cc4b8c8f892df2c423da17" Id="86240272e21948d696811ea3aef6e256" Label="9c91e72920284c3c95038da480b92b47" xmlns="http://www.ni.com/MocCommon">
+									<Terminal DataType="Int32" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+								</DataAccessor>
+								<NodeLabel AttachedTo="86240272e21948d696811ea3aef6e256" Bounds="280 130 65 14" Id="9c91e72920284c3c95038da480b92b47" SizeToText="False" xmlns="http://www.ni.com/PlatformFramework">
+									<p.Text>for local</p.Text>
+								</NodeLabel>
+								<LoopCount Bounds="1 1 15 15" Docking="Left" Id="d8c8116a17b24714a3d7564c69726088" Terminals="e6e59ba85bc64272b31633ab74ba5aae=5beb452e87f04e8783b9b8f32c16f86e, 8f257414f3e64ec2a15d1378db9c9c0c" />
+							</ForLoop>
+							<Wire Id="5beb452e87f04e8783b9b8f32c16f86e" Joints="N(2920c9ea3fa6488ca126c019fe9c5ae9:d230be0683f1440fb1d335df819482ff)|(4,40) N(d8c8116a17b24714a3d7564c69726088:e6e59ba85bc64272b31633ab74ba5aae)|(104,40)" xmlns="http://www.ni.com/PlatformFramework" />
+						</CaseStructure.Case>
+						<CaseStructure.Case Bounds="5 5 480 340" Id="8b02ae553ecc408b920623479d7013e4" Pattern="&quot;for loop with shift reg&quot;, Default">
+							<ForLoop Bounds="133 38 266 286" DiagramId="1a379e821f8041a5903da31d20ede589" Id="a6bd619c70564c4499314ab158bc5c6e">
+								<LoopIteration Bounds="5 255 15 15" Id="c8c2b89b27c4ded897922747b15a04e" />
+								<Increment Bounds="65 125 30 30" Id="8662408b3e354b68a5605fd8d01000cc" />
+								<Wire Id="3c6700c10853422ca72d6991b995ad7e" Joints="N(af6b15f975b248889a1da1b1113d3ac8:i0)|(6,140) N(8662408b3e354b68a5605fd8d01000cc:x)|(65,140)" xmlns="http://www.ni.com/PlatformFramework" />
+								<Wire Id="aed3f768f17d49ff93bb4fa5ba6f2d6d" Joints="N(8662408b3e354b68a5605fd8d01000cc:x+1)|(95,140) h(34) B(1) v(-5) h(125) N(513e693fb7d048f19912fdd13ac7aac2:1a379e821f8041a5903da31d20ede589)|(254,140) B(1) v(20) N(f2f574f3ac1d45b0892bc2fae5572267:Value)|(157,160)" xmlns="http://www.ni.com/PlatformFramework" />
+								<DataAccessor Bounds="154 155 40 15" DataItem="80c7bc32bfe648708c3bc44dbf50507c" Id="f2f574f3ac1d45b0892bc2fae5572267" Label="93394317905a4a4bb92ad43e9a0817b2" xmlns="http://www.ni.com/MocCommon">
+									<Terminal DataType="Int32" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+								</DataAccessor>
+								<NodeLabel AttachedTo="f2f574f3ac1d45b0892bc2fae5572267" Bounds="199 155 50 14" Id="93394317905a4a4bb92ad43e9a0817b2" SizeToText="False" xmlns="http://www.ni.com/PlatformFramework">
+									<p.Text>for shift</p.Text>
+								</NodeLabel>
+								<LoopCount Bounds="1 1 15 15" Docking="Left" Id="e281282fd4494a9f9e3ca8e79037f812" Terminals="a6bd619c70564c4499314ab158bc5c6e=161b9880d768460b8a68072cf8dec9d1, 1a379e821f8041a5903da31d20ede589" />
+								<RightShiftRegister Bounds="256 137 13 10" Docking="Right" Id="513e693fb7d048f19912fdd13ac7aac2" Terminals="a6bd619c70564c4499314ab158bc5c6e, 1a379e821f8041a5903da31d20ede589=aed3f768f17d49ff93bb4fa5ba6f2d6d" />
+								<LeftShiftRegister Bounds="-5 137 13 10" Docking="Left" Id="af6b15f975b248889a1da1b1113d3ac8" RightRegister="513e693fb7d048f19912fdd13ac7aac2" Terminals="o0=a9e6d3efb2f94a9a8d7ec4bfac8de4c4, i0=3c6700c10853422ca72d6991b995ad7e" />
+							</ForLoop>
+							<Wire Id="a9e6d3efb2f94a9a8d7ec4bfac8de4c4" Joints="N(ef6ddbc21f734b47b7d5b94771b77d1d:8b02ae553ecc408b920623479d7013e4)|(4,175) h(119) v(5) N(af6b15f975b248889a1da1b1113d3ac8:o0)|(128,180)" xmlns="http://www.ni.com/PlatformFramework" />
+							<Wire Id="161b9880d768460b8a68072cf8dec9d1" Joints="N(2920c9ea3fa6488ca126c019fe9c5ae9:8b02ae553ecc408b920623479d7013e4)|(4,40) h(114) v(5) N(e281282fd4494a9f9e3ca8e79037f812:a6bd619c70564c4499314ab158bc5c6e)|(134,45)" xmlns="http://www.ni.com/PlatformFramework" />
+						</CaseStructure.Case>
+						<CaseStructure.Selector Bounds="-4 110 13 10" Docking="Left" Id="7305ee78c5294f3a9544b2e473020538" Terminals="8d99f2fe9ff04835ba749738d533cee7=a3c8841b17b245c899708376aafb741c, d230be0683f1440fb1d335df819482ff, 8b02ae553ecc408b920623479d7013e4" />
+						<CaseStructure.Tunnel Bounds="-4 175 13 10" Docking="Left" Id="ef6ddbc21f734b47b7d5b94771b77d1d" Terminals="8d99f2fe9ff04835ba749738d533cee7=49fb357934df4cfa9212fd45dc2f5097, d230be0683f1440fb1d335df819482ff, 8b02ae553ecc408b920623479d7013e4=a9e6d3efb2f94a9a8d7ec4bfac8de4c4" />
+						<CaseStructure.Tunnel Bounds="-4 40 13 10" Docking="Left" Id="2920c9ea3fa6488ca126c019fe9c5ae9" Terminals="8d99f2fe9ff04835ba749738d533cee7=e21bac553cdf40c4907b158ac7757cfb, d230be0683f1440fb1d335df819482ff=5beb452e87f04e8783b9b8f32c16f86e, 8b02ae553ecc408b920623479d7013e4=161b9880d768460b8a68072cf8dec9d1" />
+					</CaseStructure>
+					<Wire Id="a3c8841b17b245c899708376aafb741c" Joints="N(970d08c349c9467ea10aaeceffdef8ce:Value)|(95,150) N(7305ee78c5294f3a9544b2e473020538:8d99f2fe9ff04835ba749738d533cee7)|(116,150)" xmlns="http://www.ni.com/PlatformFramework" />
+				</FlatSequence.Frame>
+				<FlatSequence.Frame Bounds="806 10 209 470" Id="f896ad389c7445d6a11dfce561054343">
+					<TickCount Bounds="9 320 40 40" Id="704386a7c8944b7b8a342505d07af849" />
+					<Subtract Bounds="64 370 30 30" Id="d17a4146a2354cf28b2cb7b468a45d4b" />
+					<Wire Id="e612ec4d49f84d7bab219d2241760670" Joints="N(704386a7c8944b7b8a342505d07af849:timer value)|(49,340) h(10) v(35) N(d17a4146a2354cf28b2cb7b468a45d4b:x)|(64,375)" xmlns="http://www.ni.com/PlatformFramework" />
+					<Wire Id="b429f5f102cc41a5bd40fe4fb90a5316" Joints="N(9496da6c5c8c446293279dfc1defbc1b:f896ad389c7445d6a11dfce561054343)|(4,390) N(d17a4146a2354cf28b2cb7b468a45d4b:y)|(64,390)" xmlns="http://www.ni.com/PlatformFramework" />
+					<DataAccessor Bounds="104 380 40 15" DataItem="703a0d52b574ee1817e1af7d07cda56" Id="33008c81bb24fbfb18675c4497a9068" Label="95e7ab1710774874b7e5640f44b582b7" xmlns="http://www.ni.com/MocCommon">
+						<Terminal DataType="UInt32" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+					</DataAccessor>
+					<NodeLabel AttachedTo="33008c81bb24fbfb18675c4497a9068" Bounds="149 380 55 14" Id="95e7ab1710774874b7e5640f44b582b7" xmlns="http://www.ni.com/PlatformFramework">
+						<p.Text>time [ms]</p.Text>
+					</NodeLabel>
+					<Wire Id="a7c6742a68d448c985dbe227ed21adfc" Joints="N(d17a4146a2354cf28b2cb7b468a45d4b:x-y)|(94,385) N(33008c81bb24fbfb18675c4497a9068:Value)|(107,385)" xmlns="http://www.ni.com/PlatformFramework" />
+				</FlatSequence.Frame>
+				<FlatSequence.Tunnel Bounds="797 395 13 10" Docking="VerticalSplitter" Id="9496da6c5c8c446293279dfc1defbc1b" Terminals="f896ad389c7445d6a11dfce561054343=b429f5f102cc41a5bd40fe4fb90a5316, 12a9c4ea0f7243d18badd33f3769c660=fab5172cf48466c95975a8b39c79185" />
+				<FlatSequence.Tunnel Bounds="116 395 13 10" Docking="VerticalSplitter" Id="3cc7cf90bd044ae7a776b18e67867dd6" Terminals="12a9c4ea0f7243d18badd33f3769c660=fab5172cf48466c95975a8b39c79185, 37ea1713ad97436db5fe88c552285cc0=dffec9841e1a4fde9d6edb62c6ab4215" />
+			</FlatSequence>
+		</BlockDiagram>
+		<NativeFrontPanel AllowMaximize="[bool]False" Background="[SMSolidColorBrush]#ffffffff" EnforceMaximumSize="[bool]True" Height="[float]1600" Id="13" Left="[float]0" MaxHeight="[float]1600" MaxWidth="[float]2000" MinHeight="[float]0" MinWidth="[float]0" PanelSizeMode="Fixed" Top="[float]0" Width="[float]2000" WindowTitleOption="[WindowTitleOption]None">
+			<PanelExecutionWindow Id="14" />
+			<NumericText BaseName="[string]Numérique" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="1299f0c3e5ae4c4fa4abc8cc92891270" Interval="[uint]1" IsReadOnly="[bool]True" Label="[UIModel]3ea0db260e8741d4b991db92501b013d" Left="[float]164" Maximum="[uint]4294967295" Minimum="[uint]0" TabIndex="[int]0" Top="[float]212" Value="{DataItemBinding Id=703a0d52b574ee1817e1af7d07cda56}" ValueFormatter="[string]LV:0" ValueType="[Type]UInt32" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="3ea0db260e8741d4b991db92501b013d" LabelOwner="[UIModel]1299f0c3e5ae4c4fa4abc8cc92891270" Left="[float]164" Text="[string]time [ms]" Top="[float]192" Width="[float]50" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numérique" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="3ed850a73c994f3bbbfb7a0fe7c12752" Interval="[int]1" IsReadOnly="[bool]False" Label="[UIModel]86b85136047c4cdb8d12a9e949b2080a" Left="[float]100" Maximum="[int]2147483647" Minimum="[int]-2147483648" TabIndex="[int]1" Top="[float]276" Value="{DataItemBinding Id=b829c771cdbf4c0cbc8464a06dd374c6}" ValueFormatter="[string]LV:0" ValueType="[Type]Int32" Width="[float]136" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="86b85136047c4cdb8d12a9e949b2080a" LabelOwner="[UIModel]3ed850a73c994f3bbbfb7a0fe7c12752" Left="[float]100" Text="[string]#of loops" Top="[float]256" Width="[float]51" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numérique" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="6f81c980353746928771fe666eb95576" Interval="[int]1" IsReadOnly="[bool]True" Label="[UIModel]1398e12612664b17be74c314aeecaf85" Left="[float]164" Maximum="[int]2147483647" Minimum="[int]-2147483648" TabIndex="[int]2" Top="[float]132" Value="{DataItemBinding Id=80c7bc32bfe648708c3bc44dbf50507c}" ValueFormatter="[string]LV:0" ValueType="[Type]Int32" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="1398e12612664b17be74c314aeecaf85" LabelOwner="[UIModel]6f81c980353746928771fe666eb95576" Left="[float]164" Text="[string]for shift" Top="[float]112" Width="[float]41" xmlns="http://www.ni.com/PanelCommon" />
+			<EnumSelector AllowUndefinedValueEntry="[bool]False" BaseName="[string]Enum" Enabled="[bool]True" Height="[float]24" Id="51eb4e1baa8c46a8aec39ba9ce75890e" IsTypeAheadEnabled="[bool]True" Label="[UIModel]6d33394d13f44cd49c1c6d339759d2bf" Left="[float]100" TabIndex="[int]3" Top="[float]340" Value="{DataItemBinding Id=386bff9713cf4e62a1bd5d36a54c62de}" ValueType="[Type]UInt16" VisualMode="[SelectorVisualMode]RingStyle" Width="[float]136" xmlns="http://www.ni.com/Controls.LabVIEW.Design">
+				<EnumSelectorInfo DisplayValue="[string]for loop with shift reg" DisplayValueOverride="[string]" Id="26" IsEnabled="[bool]True" Value="[ushort]0" ValueType="[Type]UInt16" />
+				<EnumSelectorInfo DisplayValue="[string]for loop with locals" DisplayValueOverride="[string]" IsEnabled="[bool]True" Value="[ushort]1" ValueType="[Type]UInt16" />
+			</EnumSelector>
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="6d33394d13f44cd49c1c6d339759d2bf" LabelOwner="[UIModel]51eb4e1baa8c46a8aec39ba9ce75890e" Left="[float]100" Text="[string]method" Top="[float]320" Width="[float]42" xmlns="http://www.ni.com/PanelCommon" />
+		</NativeFrontPanel>
+		<DataItem AdaptToDiagramType="True" DataType="UInt32" Id="703a0d52b574ee1817e1af7d07cda56" Name="time [ms]" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Int32" Id="b829c771cdbf4c0cbc8464a06dd374c6" Name="#of loops" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Int32" Id="80c7bc32bfe648708c3bc44dbf50507c" Name="for shift" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+		<DataItem DataType="@3820a4e32d034456aea9b278cff18d9a" Id="386bff9713cf4e62a1bd5d36a54c62de" Name="method" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Int32" Id="75eb5bb091cc4b8c8f892df2c423da17" Name="for local" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0</p.DefaultValue>
+		</DataItem>
+	</VirtualInstrument>
+	<DataTypeReferenceTable xmlns="http://www.ni.com/PlatformFramework">
+		<p.TypeReference TypeId="3820a4e32d034456aea9b278cff18d9a">
+			<Enumeration>
+				<Members>
+					<EnumerationMember Value="0" Name="for loop with shift reg" />
+					<EnumerationMember Value="1" Name="for loop with locals" />
+				</Members>
+				<DataType>UInt16</DataType>
+			</Enumeration>
+		</p.TypeReference>
+	</DataTypeReferenceTable>
+</SourceFile>
